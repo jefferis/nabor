@@ -17,7 +17,7 @@
 #' details.
 #' @name nabor-package
 #' @aliases nabor
-#' @useDynLib nabor
+#' @useDynLib nabor, .registration = TRUE
 #' @import Rcpp methods
 #' @references Elseberg J, Magnenat S, Siegwart R and Nuechter A (2012). 
 #'   "Comparison of nearest-neighbor-search strategies and implementations for 

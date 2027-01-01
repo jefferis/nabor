@@ -1,3 +1,17 @@
+# Load the modules via their registered symbols and store them where
+# Rcpp::loadModule() looks for modules that are already loaded. Needed because
+# loadModule() in Rcpp < 1.1.3 finds module boot routines by name, which fails
+# after R_forceSymbols(). Must come before setRcppClass() as load actions run in
+# the order that they are set. Can be removed if we ever need Rcpp >= 1.1.3.
+set_module <- function(name, pointer, ns) {
+  mod <- Rcpp::Module(pointer, PACKAGE = "nabor", where = ns)
+  assign(methods::methodsPackageMetaName("Mod", name), mod, envir = ns)
+}
+setLoadActions(
+  function(ns) set_module("class_WKNNF", .Call(`_rcpp_module_boot_class_WKNNF`), ns),
+  function(ns) set_module("class_WKNND", .Call(`_rcpp_module_boot_class_WKNND`), ns)
+)
+
 #' Wrapper classes for k-NN searches enabling repeated queries of the same tree
 #' 
 #' @description \code{WKNNF} and \code{WKNND} are reference classes that wrap 
