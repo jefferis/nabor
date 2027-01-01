@@ -1,5 +1,5 @@
 This update addresses the note on the current CRAN build relating to 
-registration of native routines as well as fixing some README URLs.
+the use of Authors@R.
 
 ## Test environments
 * local macOS install, R 4.6.1
