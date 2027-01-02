@@ -1,4 +1,4 @@
-# nabor (development version)
+# nabor 0.5.2
 
 * pkgdown docs and other doc tweaks
 * Update moved URLs and remove a dead FlyCircuit link.
