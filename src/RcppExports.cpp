@@ -27,3 +27,20 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+
+RcppExport SEXP _rcpp_module_boot_class_WKNND();
+RcppExport SEXP _rcpp_module_boot_class_WKNNF();
+
+static const R_CallMethodDef CallEntries[] = {
+    {"_nabor_knn_generic", (DL_FUNC) &_nabor_knn_generic, 6},
+    {"_rcpp_module_boot_class_WKNND", (DL_FUNC) &_rcpp_module_boot_class_WKNND, 0},
+    {"_rcpp_module_boot_class_WKNNF", (DL_FUNC) &_rcpp_module_boot_class_WKNNF, 0},
+    {NULL, NULL, 0}
+};
+
+void force_symbols(DllInfo *dll);
+RcppExport void R_init_nabor(DllInfo *dll) {
+    R_registerRoutines(dll, NULL, CallEntries, NULL, NULL);
+    R_useDynamicSymbols(dll, FALSE);
+    force_symbols(dll);
+}

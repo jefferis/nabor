@@ -2,7 +2,7 @@
 <!-- badges: start -->
 [![natverse](https://img.shields.io/badge/natverse-Part%20of%20the%20natverse-a241b6)](https://natverse.org/)
 [![CRAN status](https://www.r-pkg.org/badges/version/nabor)](https://cran.r-project.org/package=nabor)
-[![DOI](https://zenodo.org/badge/23437339.svg)](https://zenodo.org/badge/latestdoi/23437339)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.594256.svg)](https://doi.org/10.5281/zenodo.594256)
 [![Release Version](https://img.shields.io/github/release/jefferis/nabor.svg)](https://github.com/jefferis/nabor/releases/latest)
 [![R-CMD-check](https://github.com/jefferis/nabor/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jefferis/nabor/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/jefferis/nabor/branch/master/graph/badge.svg)](https://app.codecov.io/gh/jefferis/nabor)

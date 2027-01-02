@@ -1,9 +1,15 @@
-# nabor 0.5.1
+# nabor (development version)
 
 * pkgdown docs and other doc tweaks
-* Add `Authors@R` metadata requested by CRAN.
 * Update moved URLs and remove a dead FlyCircuit link.
 * Replace Travis CI with GitHub Actions checks, coverage, and a pkgdown site.
+* Register native routines and force them to be called via registered symbols
+  (fixes R-devel check NOTE).
+* Add tests for `knn` argument validation (100% coverage of `R/knn.R`).
+
+# nabor 0.5.1
+
+* Add `Authors@R` entry (subsequently requested by CRAN).
 
 # nabor 0.5.0
 
